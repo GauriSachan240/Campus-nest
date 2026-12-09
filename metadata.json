@@ -1,0 +1,6 @@
+{
+  "name": "CampusNest — Local Student Marketplace",
+  "description": "Campus-only student marketplace for verified listings, private purchase requests, safe meetups, AI listing assistance, and campus moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
